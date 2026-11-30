@@ -1,36 +1,36 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T00:19:15+00:00",
+ "generatedAt": "2026-11-30T13:42:59+00:00",
  "leagues": [
   {
    "name": "Forbidden Rites",
    "slug": "forbidden-rites",
    "file": "forbidden-rites.json",
-   "updatedAt": "2026-11-30T00:19:15+00:00"
+   "updatedAt": "2026-11-30T13:42:59+00:00"
   },
   {
    "name": "Runes of Aldur",
    "slug": "runes-of-aldur",
    "file": "runes-of-aldur.json",
-   "updatedAt": "2026-11-30T00:19:15+00:00"
+   "updatedAt": "2026-11-30T13:42:59+00:00"
   },
   {
    "name": "HC Forbidden Rites",
    "slug": "hc-forbidden-rites",
    "file": "hc-forbidden-rites.json",
-   "updatedAt": "2026-11-30T00:19:15+00:00"
+   "updatedAt": "2026-11-30T13:42:59+00:00"
   },
   {
    "name": "HC Runes of Aldur",
    "slug": "hc-runes-of-aldur",
    "file": "hc-runes-of-aldur.json",
-   "updatedAt": "2026-11-30T00:19:15+00:00"
+   "updatedAt": "2026-11-30T13:42:59+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-11-30T00:19:15+00:00"
+   "updatedAt": "2026-11-30T13:42:59+00:00"
   },
   {
    "name": "Hardcore",
@@ -41,19 +41,21 @@
   }
  ],
  "exchange": {
-  "named": 218,
-  "skipped": 274,
+  "named": 222,
+  "skipped": 293,
   "unknownSample": [
    "AbyssPinnacleKey",
    "BurningMonolithKey1",
    "BurningMonolithKey2",
    "BurningMonolithKey3",
-   "CarvedCunning",
+   "CarvedMischief",
+   "CarvedTenacity",
    "CurrencyAfflictionFragment",
    "CurrencyBreachFragment",
    "CurrencyRitualBossFragment",
    "CurrencyWildwoodFragment",
    "DeliriumPinnacleKey",
+   "EmergentInstinct",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
@@ -65,7 +67,6 @@
    "IdolCorrupted3",
    "IdolHawk",
    "IdolPanther",
-   "IdolSpecial1",
    "IdolSpecial2",
    "IdolSpecial3",
    "IdolSpecial4",
@@ -74,18 +75,17 @@
    "IdolSpecial7",
    "IdolStoat",
    "MothersoulEgg",
+   "MothersoulEmbryo",
    "OmenOnAbyssGuarenteeLichTypeMod1",
    "OmenOnAbyssGuarenteeLichTypeMod2",
    "OmenOnAbyssGuarenteeLichTypeMod3",
+   "OmenOnAnnulRemoveSuffixes",
    "OmenOnChaosMapMonsterRarity",
    "OmenOnDeathPreventExpLoss",
    "OmenOnExaltAddPrefixes",
-   "OmenOnExaltAddSuffixes",
-   "OmenOnExaltAddTwoMods",
-   "OmenOnLowLifeFullyHeal",
-   "OmenOnLowLifeRecoverCharges"
+   "OmenOnExaltAddSuffixes"
   ],
-  "latestHour": 1795993200
+  "latestHour": 1796040000
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
