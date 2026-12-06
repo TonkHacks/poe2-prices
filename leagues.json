@@ -1,36 +1,36 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T18:01:18+00:00",
+ "generatedAt": "2026-12-06T00:07:13+00:00",
  "leagues": [
   {
    "name": "Forbidden Rites",
    "slug": "forbidden-rites",
    "file": "forbidden-rites.json",
-   "updatedAt": "2026-12-05T18:01:18+00:00"
+   "updatedAt": "2026-12-06T00:07:13+00:00"
   },
   {
    "name": "Runes of Aldur",
    "slug": "runes-of-aldur",
    "file": "runes-of-aldur.json",
-   "updatedAt": "2026-12-05T18:01:18+00:00"
+   "updatedAt": "2026-12-06T00:07:13+00:00"
   },
   {
    "name": "HC Forbidden Rites",
    "slug": "hc-forbidden-rites",
    "file": "hc-forbidden-rites.json",
-   "updatedAt": "2026-12-05T18:01:18+00:00"
+   "updatedAt": "2026-12-06T00:07:13+00:00"
   },
   {
    "name": "HC Runes of Aldur",
    "slug": "hc-runes-of-aldur",
    "file": "hc-runes-of-aldur.json",
-   "updatedAt": "2026-12-05T18:01:18+00:00"
+   "updatedAt": "2026-12-06T00:07:13+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-05T18:01:18+00:00"
+   "updatedAt": "2026-12-06T00:07:13+00:00"
   },
   {
    "name": "Hardcore",
@@ -41,21 +41,19 @@
   }
  ],
  "exchange": {
-  "named": 225,
-  "skipped": 300,
+  "named": 215,
+  "skipped": 283,
   "unknownSample": [
    "AbyssPinnacleKey",
    "BurningMonolithKey1",
    "BurningMonolithKey2",
    "BurningMonolithKey3",
+   "CarvedMischief",
    "CurrencyAfflictionFragment",
    "CurrencyBreachFragment",
-   "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
    "CurrencyWildwoodFragment",
    "DeliriumPinnacleKey",
-   "EmergentInstinct",
-   "EmergentProtection",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
@@ -63,29 +61,31 @@
    "Expedition2LogbookVorana",
    "ExpeditionPinnacleKey",
    "IdolCorrupted1",
-   "IdolCorrupted2",
    "IdolCorrupted3",
    "IdolHawk",
    "IdolPanther",
    "IdolSpecial1",
-   "IdolSpecial2",
-   "IdolSpecial4",
    "IdolSpecial5",
    "IdolSpecial6",
    "IdolStoat",
-   "MothersoulEgg",
    "MothersoulEmbryo",
    "OmenOnAbyssGuarenteeLichTypeMod1",
    "OmenOnAbyssGuarenteeLichTypeMod2",
    "OmenOnAbyssGuarenteeLichTypeMod3",
    "OmenOnChaosMapMonsterRarity",
-   "OmenOnChaosPrefix",
    "OmenOnDeathPreventExpLoss",
    "OmenOnExaltAddPrefixes",
    "OmenOnExaltAddSuffixes",
-   "OmenOnExaltAddTwoMods"
+   "OmenOnExaltAddTwoMods",
+   "OmenOnLowLifeFullyHeal",
+   "OmenOnLowLifeRecoverCharges",
+   "OmenRogueExileSummonsPartyMember",
+   "OmenStrongboxOpenableAgain",
+   "OmenTormentedMonsterReleased",
+   "ReservationGemUncut10",
+   "ReservationGemUncut11"
   ],
-  "latestHour": 1796490000
+  "latestHour": 1796511600
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
