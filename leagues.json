@@ -1,36 +1,37 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T00:07:13+00:00",
+ "generatedAt": "2026-12-06T07:36:41+00:00",
  "leagues": [
   {
    "name": "Forbidden Rites",
    "slug": "forbidden-rites",
    "file": "forbidden-rites.json",
-   "updatedAt": "2026-12-06T00:07:13+00:00"
+   "updatedAt": "2026-12-06T07:36:41+00:00"
   },
   {
    "name": "Runes of Aldur",
    "slug": "runes-of-aldur",
    "file": "runes-of-aldur.json",
-   "updatedAt": "2026-12-06T00:07:13+00:00"
+   "updatedAt": "2026-12-06T07:36:41+00:00"
   },
   {
    "name": "HC Forbidden Rites",
    "slug": "hc-forbidden-rites",
    "file": "hc-forbidden-rites.json",
-   "updatedAt": "2026-12-06T00:07:13+00:00"
+   "updatedAt": "2026-12-06T07:36:41+00:00"
   },
   {
    "name": "HC Runes of Aldur",
    "slug": "hc-runes-of-aldur",
    "file": "hc-runes-of-aldur.json",
+   "stale": true,
    "updatedAt": "2026-12-06T00:07:13+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-06T00:07:13+00:00"
+   "updatedAt": "2026-12-06T07:36:41+00:00"
   },
   {
    "name": "Hardcore",
@@ -41,16 +42,16 @@
   }
  ],
  "exchange": {
-  "named": 215,
-  "skipped": 283,
+  "named": 205,
+  "skipped": 243,
   "unknownSample": [
    "AbyssPinnacleKey",
+   "BreachPinnacleKey",
    "BurningMonolithKey1",
    "BurningMonolithKey2",
    "BurningMonolithKey3",
-   "CarvedMischief",
-   "CurrencyAfflictionFragment",
    "CurrencyBreachFragment",
+   "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
    "CurrencyWildwoodFragment",
    "DeliriumPinnacleKey",
@@ -63,12 +64,12 @@
    "IdolCorrupted1",
    "IdolCorrupted3",
    "IdolHawk",
-   "IdolPanther",
    "IdolSpecial1",
+   "IdolSpecial2",
+   "IdolSpecial3",
    "IdolSpecial5",
    "IdolSpecial6",
-   "IdolStoat",
-   "MothersoulEmbryo",
+   "IdolSpecial7",
    "OmenOnAbyssGuarenteeLichTypeMod1",
    "OmenOnAbyssGuarenteeLichTypeMod2",
    "OmenOnAbyssGuarenteeLichTypeMod3",
@@ -85,7 +86,7 @@
    "ReservationGemUncut10",
    "ReservationGemUncut11"
   ],
-  "latestHour": 1796511600
+  "latestHour": 1796536800
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
