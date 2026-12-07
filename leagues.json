@@ -1,90 +1,66 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T08:25:00+00:00",
+ "generatedAt": "2026-12-07T22:53:17+00:00",
  "leagues": [
-  {
-   "name": "Forbidden Rites",
-   "slug": "forbidden-rites",
-   "file": "forbidden-rites.json",
-   "updatedAt": "2026-12-07T08:25:00+00:00"
-  },
-  {
-   "name": "Runes of Aldur",
-   "slug": "runes-of-aldur",
-   "file": "runes-of-aldur.json",
-   "updatedAt": "2026-12-07T08:25:00+00:00"
-  },
-  {
-   "name": "HC Forbidden Rites",
-   "slug": "hc-forbidden-rites",
-   "file": "hc-forbidden-rites.json",
-   "updatedAt": "2026-12-07T08:25:00+00:00"
-  },
-  {
-   "name": "HC Runes of Aldur",
-   "slug": "hc-runes-of-aldur",
-   "file": "hc-runes-of-aldur.json",
-   "updatedAt": "2026-12-07T08:25:00+00:00"
-  },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-07T08:25:00+00:00"
+   "updatedAt": "2026-12-07T22:53:17+00:00"
   },
   {
    "name": "Hardcore",
    "slug": "hardcore",
    "file": "hardcore.json",
-   "updatedAt": "2026-12-07T08:25:00+00:00"
+   "updatedAt": "2026-12-07T22:53:17+00:00"
   }
  ],
  "exchange": {
-  "named": 201,
-  "skipped": 247,
+  "named": 64,
+  "skipped": 52,
   "unknownSample": [
-   "AbyssPinnacleKey",
-   "BurningMonolithKey3",
-   "CurrencyAfflictionFragment",
-   "CurrencyBreachFragment",
-   "CurrencyIncursionVaalIncubator",
-   "CurrencyRitualBossFragment",
-   "CurrencyWildwoodFragment",
-   "DeliriumPinnacleKey",
-   "EmergentProtection",
-   "Expedition2Logbook",
-   "Expedition2LogbookMedved",
-   "Expedition2LogbookOlroth",
-   "Expedition2LogbookUhtred",
-   "Expedition2LogbookVorana",
-   "ExpeditionPinnacleKey",
-   "IdolCorrupted2",
-   "IdolCorrupted3",
-   "IdolHawk",
-   "IdolSpecial1",
-   "IdolSpecial2",
-   "IdolSpecial3",
-   "IdolSpecial4",
-   "IdolSpecial5",
-   "IdolSpecial6",
-   "IdolSpecial7",
-   "IdolStoat",
-   "MothersoulEgg",
-   "MothersoulEmbryo",
+   "BurningMonolithKey1",
    "OmenOnAbyssGuarenteeLichTypeMod1",
    "OmenOnAbyssGuarenteeLichTypeMod2",
    "OmenOnAbyssGuarenteeLichTypeMod3",
-   "OmenOnChaosLowestLevelMod",
    "OmenOnChaosMapMonsterRarity",
    "OmenOnDeathPreventExpLoss",
-   "OmenOnExaltAddPrefixes",
-   "OmenOnExaltAddSuffixes",
    "OmenOnExaltAddTwoMods",
    "OmenOnLowLifeFullyHeal",
-   "OmenOnLowLifeRecoverCharges",
-   "OmenRogueExileSummonsPartyMember"
+   "ReservationGemUncut14",
+   "ReservationGemUncut15",
+   "ReservationGemUncut17",
+   "ReservationGemUncut18",
+   "ReservationGemUncut19",
+   "ReservationGemUncut4",
+   "RuneAccuracy",
+   "RuneAccuracyGreater",
+   "RuneColdGreater",
+   "RuneDexterityGreater",
+   "RuneEnhanceGreater",
+   "RuneFireGreater",
+   "RuneLifeGreater",
+   "RuneLightningGreater",
+   "RuneManaRecoveryGreater",
+   "RuneSpecial2",
+   "RuneSpecial9",
+   "RuneStunGreater",
+   "SkillGemUncut1",
+   "SkillGemUncut12",
+   "SkillGemUncut13",
+   "SkillGemUncut14",
+   "SkillGemUncut16",
+   "SkillGemUncut17",
+   "SkillGemUncut18",
+   "SkillGemUncut19",
+   "SkillGemUncut3",
+   "SkillGemUncut8",
+   "SkillGemUncut9",
+   "SoulCoreChaos",
+   "SupportGemAhnsCitadel",
+   "SupportGemArakaalisLust"
   ],
-  "latestHour": 1796626800
+  "latestHour": 1796677200
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
