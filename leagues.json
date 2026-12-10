@@ -1,40 +1,39 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T11:25:14+00:00",
+ "generatedAt": "2026-12-10T03:04:22+00:00",
  "leagues": [
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-09T11:25:14+00:00"
+   "updatedAt": "2026-12-10T03:04:22+00:00"
   },
   {
    "name": "Hardcore",
    "slug": "hardcore",
    "file": "hardcore.json",
-   "updatedAt": "2026-12-09T11:25:14+00:00"
+   "updatedAt": "2026-12-10T03:04:22+00:00"
   }
  ],
  "exchange": {
-  "named": 149,
-  "skipped": 184,
+  "named": 174,
+  "skipped": 192,
   "unknownSample": [
    "AbyssPinnacleKey",
    "CurrencyAfflictionFragment",
    "CurrencyBreachFragment",
+   "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
    "CurrencyWildwoodFragment",
-   "EmergentInstinct",
-   "EmergentProtection",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
-   "IdolSpecial3",
-   "IdolSpecial4",
-   "IdolSpecial5",
+   "Expedition2LogbookOlroth",
+   "Expedition2LogbookVorana",
+   "IdolStoat",
    "OmenOnAbyssGuarenteeLichTypeMod1",
    "OmenOnAbyssGuarenteeLichTypeMod2",
    "OmenOnAbyssGuarenteeLichTypeMod3",
-   "OmenOnChaosLowestLevelMod",
+   "OmenOnAnnulRemoveSuffixes",
    "OmenOnChaosMapMonsterRarity",
    "OmenOnDeathPreventExpLoss",
    "OmenOnExaltAddPrefixes",
@@ -42,6 +41,7 @@
    "OmenOnExaltAddTwoMods",
    "OmenOnLowLifeFullyHeal",
    "OmenOnLowLifeRecoverCharges",
+   "OmenRogueExileSummonsPartyMember",
    "ReservationGemUncut10",
    "ReservationGemUncut11",
    "ReservationGemUncut12",
@@ -60,7 +60,7 @@
    "ReservationGemUncut8",
    "ReservationGemUncut9"
   ],
-  "latestHour": 1796810400
+  "latestHour": 1796868000
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
