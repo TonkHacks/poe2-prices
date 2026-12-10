@@ -1,39 +1,38 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T03:04:22+00:00",
+ "generatedAt": "2026-12-10T18:14:24+00:00",
  "leagues": [
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-10T03:04:22+00:00"
+   "updatedAt": "2026-12-10T18:14:24+00:00"
   },
   {
    "name": "Hardcore",
    "slug": "hardcore",
    "file": "hardcore.json",
-   "updatedAt": "2026-12-10T03:04:22+00:00"
+   "updatedAt": "2026-12-10T18:14:24+00:00"
   }
  ],
  "exchange": {
-  "named": 174,
-  "skipped": 192,
+  "named": 153,
+  "skipped": 201,
   "unknownSample": [
    "AbyssPinnacleKey",
+   "BurningMonolithKey2",
    "CurrencyAfflictionFragment",
    "CurrencyBreachFragment",
-   "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
    "CurrencyWildwoodFragment",
+   "DeliriumPinnacleKey",
    "Expedition2Logbook",
-   "Expedition2LogbookMedved",
-   "Expedition2LogbookOlroth",
-   "Expedition2LogbookVorana",
+   "IdolSpecial3",
+   "IdolSpecial5",
    "IdolStoat",
    "OmenOnAbyssGuarenteeLichTypeMod1",
    "OmenOnAbyssGuarenteeLichTypeMod2",
    "OmenOnAbyssGuarenteeLichTypeMod3",
-   "OmenOnAnnulRemoveSuffixes",
    "OmenOnChaosMapMonsterRarity",
    "OmenOnDeathPreventExpLoss",
    "OmenOnExaltAddPrefixes",
@@ -58,9 +57,10 @@
    "ReservationGemUncut6",
    "ReservationGemUncut7",
    "ReservationGemUncut8",
-   "ReservationGemUncut9"
+   "ReservationGemUncut9",
+   "RitualPinnacleEffigyPiece"
   ],
-  "latestHour": 1796868000
+  "latestHour": 1796922000
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
