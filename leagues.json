@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T02:36:11+00:00",
+ "generatedAt": "2026-12-12T18:16:19+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-12T02:36:11+00:00"
+   "updatedAt": "2026-12-12T18:16:19+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-12T02:36:11+00:00"
+   "updatedAt": "2026-12-12T18:16:19+00:00"
   },
   {
    "name": "Standard",
@@ -32,55 +32,61 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-12T02:36:11+00:00"
+   "updatedAt": "2026-12-12T18:16:19+00:00"
+  },
+  {
+   "name": "HC Early Access",
+   "slug": "hc-early-access",
+   "file": "hc-early-access.json",
+   "updatedAt": "2026-12-12T18:16:19+00:00"
   }
  ],
  "exchange": {
-  "named": 88,
-  "skipped": 87,
+  "named": 194,
+  "skipped": 353,
   "unknownSample": [
    "AbyssPinnacleKey",
+   "AmanamusGaze",
+   "BurningMonolithKey1",
+   "BurningMonolithKey2",
+   "BurningMonolithKey3",
+   "CarvedTenacity",
+   "ConquerorsReforgeArmour",
+   "ConquerorsReforgeArmourHigh",
    "ConquerorsReforgeArmourLow",
    "ConquerorsReforgeArmourModTier",
+   "ConquerorsReforgeEzomyte",
+   "ConquerorsReforgeJewel",
+   "ConquerorsReforgeJewellery",
+   "ConquerorsReforgeJewelleryHigh",
    "ConquerorsReforgeJewelleryLow",
    "ConquerorsReforgeJewelleryModTier",
+   "ConquerorsReforgeKarui",
+   "ConquerorsReforgeMaraketh",
+   "ConquerorsReforgeWeapon",
+   "ConquerorsReforgeWeaponHigh",
    "ConquerorsReforgeWeaponLow",
    "ConquerorsReforgeWeaponModTier",
+   "CurrencyBreachFragment",
    "CurrencyRitualBossFragment",
-   "OmenOnAbyssVeilAllAndCorrupt",
-   "ReservationGemUncut10",
-   "ReservationGemUncut11",
-   "ReservationGemUncut12",
-   "ReservationGemUncut13",
-   "ReservationGemUncut14",
-   "ReservationGemUncut17",
-   "ReservationGemUncut18",
-   "ReservationGemUncut4",
-   "ReservationGemUncut5",
-   "ReservationGemUncut6",
-   "ReservationGemUncut7",
-   "ReservationGemUncut8",
-   "ReservationGemUncut9",
-   "RuneCold",
-   "RuneColdGreater",
-   "RuneColdLesser",
-   "RuneDexterity",
-   "RuneDexterityGreater",
-   "RuneDexterityLesser",
-   "RuneEnhance",
-   "RuneEnhanceGreater",
-   "RuneEnhanceLesser",
-   "RuneFire",
-   "RuneFireGreater",
-   "RuneFireLesser",
-   "RuneIntelligence",
-   "RuneIntelligenceGreater",
-   "RuneIntelligenceLesser",
-   "RuneLife",
-   "RuneLifeLesser",
-   "RuneLifeRecovery"
+   "CurrencyWildwoodFragment",
+   "EmergentInstinct",
+   "EmergentProtection",
+   "EmergentVigour",
+   "Expedition2Logbook",
+   "Expedition2LogbookMedved",
+   "Expedition2LogbookOlroth",
+   "Expedition2LogbookUhtred",
+   "Expedition2LogbookVorana",
+   "ExpeditionPinnacleKey",
+   "IdolCorrupted1",
+   "IdolCorrupted2",
+   "IdolCorrupted3",
+   "IdolHawk",
+   "IdolPanther",
+   "IdolSpecial1"
   ],
-  "latestHour": 1797037200
+  "latestHour": 1797094800
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
