@@ -1,25 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T18:16:19+00:00",
+ "generatedAt": "2026-12-13T07:37:16+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-12T18:16:19+00:00"
+   "updatedAt": "2026-12-13T07:37:16+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-12T18:16:19+00:00"
+   "updatedAt": "2026-12-13T07:37:16+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "stale": true,
-   "updatedAt": "2026-12-11T09:16:28+00:00"
+   "updatedAt": "2026-12-13T07:37:16+00:00"
   },
   {
    "name": "Hardcore",
@@ -32,24 +31,26 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-12T18:16:19+00:00"
+   "updatedAt": "2026-12-13T07:37:16+00:00"
   },
   {
    "name": "HC Early Access",
    "slug": "hc-early-access",
    "file": "hc-early-access.json",
-   "updatedAt": "2026-12-12T18:16:19+00:00"
+   "updatedAt": "2026-12-13T07:37:16+00:00"
   }
  ],
  "exchange": {
-  "named": 194,
-  "skipped": 353,
+  "named": 216,
+  "skipped": 395,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
    "BurningMonolithKey1",
    "BurningMonolithKey2",
    "BurningMonolithKey3",
+   "CarvedCunning",
+   "CarvedMajesty",
    "CarvedTenacity",
    "ConquerorsReforgeArmour",
    "ConquerorsReforgeArmourHigh",
@@ -63,14 +64,16 @@
    "ConquerorsReforgeJewelleryModTier",
    "ConquerorsReforgeKarui",
    "ConquerorsReforgeMaraketh",
+   "ConquerorsReforgeVampireJewellery",
    "ConquerorsReforgeWeapon",
    "ConquerorsReforgeWeaponHigh",
    "ConquerorsReforgeWeaponLow",
    "ConquerorsReforgeWeaponModTier",
    "CurrencyBreachFragment",
+   "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
-   "CurrencyWildwoodFragment",
    "EmergentInstinct",
+   "EmergentPossibility",
    "EmergentProtection",
    "EmergentVigour",
    "Expedition2Logbook",
@@ -80,13 +83,9 @@
    "Expedition2LogbookVorana",
    "ExpeditionPinnacleKey",
    "IdolCorrupted1",
-   "IdolCorrupted2",
-   "IdolCorrupted3",
-   "IdolHawk",
-   "IdolPanther",
-   "IdolSpecial1"
+   "IdolCorrupted2"
   ],
-  "latestHour": 1797094800
+  "latestHour": 1797141600
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
