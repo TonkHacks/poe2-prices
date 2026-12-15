@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T19:18:43+00:00",
+ "generatedAt": "2026-12-15T15:26:25+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-14T19:18:43+00:00"
+   "updatedAt": "2026-12-15T15:26:25+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-14T19:18:43+00:00"
+   "updatedAt": "2026-12-15T15:26:25+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-14T19:18:43+00:00"
+   "updatedAt": "2026-12-15T15:26:25+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,7 +31,7 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-14T19:18:43+00:00"
+   "updatedAt": "2026-12-15T15:26:25+00:00"
   },
   {
    "name": "HC Early Access",
@@ -43,7 +43,7 @@
  ],
  "exchange": {
   "named": 233,
-  "skipped": 423,
+  "skipped": 431,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -72,6 +72,7 @@
    "ConquerorsReforgeWeaponHigh",
    "ConquerorsReforgeWeaponLow",
    "ConquerorsReforgeWeaponModTier",
+   "CurrencyAfflictionFragment",
    "CurrencyBreachFragment",
    "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
@@ -83,10 +84,9 @@
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
-   "Expedition2LogbookUhtred",
-   "Expedition2LogbookVorana"
+   "Expedition2LogbookUhtred"
   ],
-  "latestHour": 1797271200
+  "latestHour": 1797343200
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
