@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T12:48:18+00:00",
+ "generatedAt": "2026-12-18T19:46:33+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-18T12:48:18+00:00"
+   "updatedAt": "2026-12-18T19:46:33+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-18T12:48:18+00:00"
+   "updatedAt": "2026-12-18T19:46:33+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-18T12:48:18+00:00"
+   "updatedAt": "2026-12-18T19:46:33+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,19 +31,18 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-18T12:48:18+00:00"
+   "updatedAt": "2026-12-18T19:46:33+00:00"
   },
   {
    "name": "HC Early Access",
    "slug": "hc-early-access",
    "file": "hc-early-access.json",
-   "stale": true,
-   "updatedAt": "2026-12-17T01:47:07+00:00"
+   "updatedAt": "2026-12-18T19:46:33+00:00"
   }
  ],
  "exchange": {
-  "named": 232,
-  "skipped": 416,
+  "named": 233,
+  "skipped": 419,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -52,7 +51,6 @@
    "BurningMonolithKey2",
    "BurningMonolithKey3",
    "CarvedCunning",
-   "CarvedMajesty",
    "CarvedMischief",
    "CarvedTenacity",
    "ConquerorsReforgeArmour",
@@ -76,7 +74,6 @@
    "CurrencyBreachFragment",
    "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
-   "CurrencyWildwoodFragment",
    "DeliriumPinnacleKey",
    "EmergentInstinct",
    "EmergentPossibility",
@@ -84,9 +81,11 @@
    "EmergentVigour",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
-   "Expedition2LogbookOlroth"
+   "Expedition2LogbookOlroth",
+   "Expedition2LogbookUhtred",
+   "Expedition2LogbookVorana"
   ],
-  "latestHour": 1797591600
+  "latestHour": 1797616800
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
