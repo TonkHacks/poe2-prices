@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T22:07:11+00:00",
+ "generatedAt": "2026-12-18T05:25:41+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-17T22:07:11+00:00"
+   "updatedAt": "2026-12-18T05:25:41+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-17T22:07:11+00:00"
+   "updatedAt": "2026-12-18T05:25:41+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-17T22:07:11+00:00"
+   "updatedAt": "2026-12-18T05:25:41+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,7 +31,7 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-17T22:07:11+00:00"
+   "updatedAt": "2026-12-18T05:25:41+00:00"
   },
   {
    "name": "HC Early Access",
@@ -43,7 +43,7 @@
  ],
  "exchange": {
   "named": 233,
-  "skipped": 411,
+  "skipped": 413,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -80,13 +80,13 @@
    "EmergentInstinct",
    "EmergentPossibility",
    "EmergentProtection",
-   "EmergentVigour",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
-   "Expedition2LogbookUhtred"
+   "Expedition2LogbookUhtred",
+   "Expedition2LogbookVorana"
   ],
-  "latestHour": 1797541200
+  "latestHour": 1797566400
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
