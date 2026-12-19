@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T00:30:46+00:00",
+ "generatedAt": "2026-12-19T09:15:03+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-19T00:30:46+00:00"
+   "updatedAt": "2026-12-19T09:15:03+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-19T00:30:46+00:00"
+   "updatedAt": "2026-12-19T09:15:03+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-19T00:30:46+00:00"
+   "updatedAt": "2026-12-19T09:15:03+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,18 +31,19 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-19T00:30:46+00:00"
+   "updatedAt": "2026-12-19T09:15:03+00:00"
   },
   {
    "name": "HC Early Access",
    "slug": "hc-early-access",
    "file": "hc-early-access.json",
+   "stale": true,
    "updatedAt": "2026-12-19T00:30:46+00:00"
   }
  ],
  "exchange": {
-  "named": 234,
-  "skipped": 407,
+  "named": 233,
+  "skipped": 415,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -51,6 +52,7 @@
    "BurningMonolithKey2",
    "BurningMonolithKey3",
    "CarvedCunning",
+   "CarvedMajesty",
    "CarvedMischief",
    "CarvedTenacity",
    "ConquerorsReforgeArmour",
@@ -76,16 +78,15 @@
    "CurrencyRitualBossFragment",
    "DeliriumPinnacleKey",
    "EmergentInstinct",
+   "EmergentPossibility",
    "EmergentProtection",
+   "EmergentVigour",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
-   "Expedition2LogbookUhtred",
-   "Expedition2LogbookVorana",
-   "ExpeditionPinnacleKey",
-   "EzomyteKey"
+   "Expedition2LogbookUhtred"
   ],
-  "latestHour": 1797634800
+  "latestHour": 1797667200
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
