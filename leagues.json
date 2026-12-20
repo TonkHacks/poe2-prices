@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T05:03:21+00:00",
+ "generatedAt": "2026-12-20T12:19:40+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-20T05:03:21+00:00"
+   "updatedAt": "2026-12-20T12:19:40+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-20T05:03:21+00:00"
+   "updatedAt": "2026-12-20T12:19:40+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-20T05:03:21+00:00"
+   "updatedAt": "2026-12-20T12:19:40+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,22 +31,21 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-20T05:03:21+00:00"
+   "updatedAt": "2026-12-20T12:19:40+00:00"
   },
   {
    "name": "HC Early Access",
    "slug": "hc-early-access",
    "file": "hc-early-access.json",
-   "updatedAt": "2026-12-20T05:03:21+00:00"
+   "updatedAt": "2026-12-20T12:19:40+00:00"
   }
  ],
  "exchange": {
   "named": 233,
-  "skipped": 408,
+  "skipped": 410,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
-   "AugmentAnoint",
    "BreachPinnacleKey",
    "BurningMonolithKey1",
    "BurningMonolithKey2",
@@ -75,17 +74,18 @@
    "CurrencyBreachFragment",
    "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
-   "CurrencyWildwoodFragment",
    "DeliriumPinnacleKey",
    "EmergentInstinct",
+   "EmergentPossibility",
    "EmergentProtection",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
    "Expedition2LogbookUhtred",
-   "Expedition2LogbookVorana"
+   "Expedition2LogbookVorana",
+   "ExpeditionPinnacleKey"
   ],
-  "latestHour": 1797739200
+  "latestHour": 1797764400
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
