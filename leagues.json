@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T23:53:00+00:00",
+ "generatedAt": "2026-12-20T05:03:21+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-19T23:53:00+00:00"
+   "updatedAt": "2026-12-20T05:03:21+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-19T23:53:00+00:00"
+   "updatedAt": "2026-12-20T05:03:21+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-19T23:53:00+00:00"
+   "updatedAt": "2026-12-20T05:03:21+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,22 +31,23 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-19T23:53:00+00:00"
+   "updatedAt": "2026-12-20T05:03:21+00:00"
   },
   {
    "name": "HC Early Access",
    "slug": "hc-early-access",
    "file": "hc-early-access.json",
-   "stale": true,
-   "updatedAt": "2026-12-19T00:30:46+00:00"
+   "updatedAt": "2026-12-20T05:03:21+00:00"
   }
  ],
  "exchange": {
-  "named": 232,
-  "skipped": 404,
+  "named": 233,
+  "skipped": 408,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
+   "AugmentAnoint",
+   "BreachPinnacleKey",
    "BurningMonolithKey1",
    "BurningMonolithKey2",
    "BurningMonolithKey3",
@@ -74,6 +75,7 @@
    "CurrencyBreachFragment",
    "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
+   "CurrencyWildwoodFragment",
    "DeliriumPinnacleKey",
    "EmergentInstinct",
    "EmergentProtection",
@@ -81,12 +83,9 @@
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
    "Expedition2LogbookUhtred",
-   "Expedition2LogbookVorana",
-   "ExpeditionPinnacleKey",
-   "EzomyteKey",
-   "IdolCorrupted1"
+   "Expedition2LogbookVorana"
   ],
-  "latestHour": 1797717600
+  "latestHour": 1797739200
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
