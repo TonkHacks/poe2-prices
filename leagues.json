@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T01:29:26+00:00",
+ "generatedAt": "2026-12-24T10:25:22+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-24T01:29:26+00:00"
+   "updatedAt": "2026-12-24T10:25:22+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-24T01:29:26+00:00"
+   "updatedAt": "2026-12-24T10:25:22+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-24T01:29:26+00:00"
+   "updatedAt": "2026-12-24T10:25:22+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,7 +31,7 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-24T01:29:26+00:00"
+   "updatedAt": "2026-12-24T10:25:22+00:00"
   },
   {
    "name": "HC Early Access",
@@ -42,8 +42,8 @@
   }
  ],
  "exchange": {
-  "named": 232,
-  "skipped": 417,
+  "named": 233,
+  "skipped": 421,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -73,20 +73,20 @@
    "ConquerorsReforgeWeaponModTier",
    "CurrencyAfflictionFragment",
    "CurrencyBreachFragment",
+   "CurrencyConquerorsBloodboundEssence",
+   "CurrencyConquerorsSanguarEssence",
    "CurrencyIncursionVaalIncubator",
    "CurrencyRitualBossFragment",
    "DeliriumPinnacleKey",
    "EmergentInstinct",
+   "EmergentProtection",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
    "Expedition2LogbookUhtred",
-   "Expedition2LogbookVorana",
-   "ExpeditionPinnacleKey",
-   "EzomyteKey",
-   "IdolBat"
+   "Expedition2LogbookVorana"
   ],
-  "latestHour": 1798070400
+  "latestHour": 1798102800
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
