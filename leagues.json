@@ -1,37 +1,36 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T22:29:27+00:00",
+ "generatedAt": "2026-12-29T07:09:58+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-28T22:29:27+00:00"
+   "updatedAt": "2026-12-29T07:09:58+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-28T22:29:27+00:00"
+   "updatedAt": "2026-12-29T07:09:58+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-28T22:29:27+00:00"
+   "updatedAt": "2026-12-29T07:09:58+00:00"
   },
   {
    "name": "Hardcore",
    "slug": "hardcore",
    "file": "hardcore.json",
-   "stale": true,
-   "updatedAt": "2026-12-11T09:16:28+00:00"
+   "updatedAt": "2026-12-29T07:09:58+00:00"
   },
   {
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-28T22:29:27+00:00"
+   "updatedAt": "2026-12-29T07:09:58+00:00"
   },
   {
    "name": "HC Early Access",
@@ -42,8 +41,8 @@
   }
  ],
  "exchange": {
-  "named": 232,
-  "skipped": 421,
+  "named": 234,
+  "skipped": 426,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -52,7 +51,6 @@
    "BurningMonolithKey2",
    "BurningMonolithKey3",
    "CarvedCunning",
-   "CarvedMajesty",
    "CarvedMischief",
    "CarvedTenacity",
    "ConquerorsReforgeArmour",
@@ -82,11 +80,12 @@
    "EmergentInstinct",
    "EmergentPossibility",
    "EmergentProtection",
-   "EmergentVigour",
    "Expedition2Logbook",
-   "Expedition2LogbookMedved"
+   "Expedition2LogbookMedved",
+   "Expedition2LogbookOlroth",
+   "Expedition2LogbookUhtred"
   ],
-  "latestHour": 1798491600
+  "latestHour": 1798524000
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
