@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T06:24:35+00:00",
+ "generatedAt": "2026-12-31T17:13:43+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-31T06:24:35+00:00"
+   "updatedAt": "2026-12-31T17:13:43+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2026-12-31T06:24:35+00:00"
+   "updatedAt": "2026-12-31T17:13:43+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2026-12-31T06:24:35+00:00"
+   "updatedAt": "2026-12-31T17:13:43+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,7 +31,7 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2026-12-31T06:24:35+00:00"
+   "updatedAt": "2026-12-31T17:13:43+00:00"
   },
   {
    "name": "HC Early Access",
@@ -42,8 +42,8 @@
   }
  ],
  "exchange": {
-  "named": 232,
-  "skipped": 416,
+  "named": 234,
+  "skipped": 427,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -86,7 +86,7 @@
    "Expedition2LogbookVorana",
    "ExpeditionPinnacleKey"
   ],
-  "latestHour": 1798693200
+  "latestHour": 1798732800
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
