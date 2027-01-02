@@ -1,24 +1,24 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T06:20:06+00:00",
+ "generatedAt": "2027-01-02T16:17:00+00:00",
  "leagues": [
   {
    "name": "Conquerors of Wraeclast",
    "slug": "conquerors-of-wraeclast",
    "file": "conquerors-of-wraeclast.json",
-   "updatedAt": "2027-01-02T06:20:06+00:00"
+   "updatedAt": "2027-01-02T16:17:00+00:00"
   },
   {
    "name": "HC Conquerors of Wraeclast",
    "slug": "hc-conquerors-of-wraeclast",
    "file": "hc-conquerors-of-wraeclast.json",
-   "updatedAt": "2027-01-02T06:20:06+00:00"
+   "updatedAt": "2027-01-02T16:17:00+00:00"
   },
   {
    "name": "Standard",
    "slug": "standard",
    "file": "standard.json",
-   "updatedAt": "2027-01-02T06:20:06+00:00"
+   "updatedAt": "2027-01-02T16:17:00+00:00"
   },
   {
    "name": "Hardcore",
@@ -31,18 +31,18 @@
    "name": "Early Access",
    "slug": "early-access",
    "file": "early-access.json",
-   "updatedAt": "2027-01-02T06:20:06+00:00"
+   "updatedAt": "2027-01-02T16:17:00+00:00"
   },
   {
    "name": "HC Early Access",
    "slug": "hc-early-access",
    "file": "hc-early-access.json",
-   "updatedAt": "2027-01-02T06:20:06+00:00"
+   "updatedAt": "2027-01-02T16:17:00+00:00"
   }
  ],
  "exchange": {
-  "named": 234,
-  "skipped": 415,
+  "named": 233,
+  "skipped": 416,
   "unknownSample": [
    "AbyssPinnacleKey",
    "AmanamusGaze",
@@ -51,6 +51,7 @@
    "BurningMonolithKey2",
    "BurningMonolithKey3",
    "CarvedCunning",
+   "CarvedMajesty",
    "CarvedMischief",
    "CarvedTenacity",
    "ConquerorsReforgeArmour",
@@ -78,14 +79,13 @@
    "CurrencyRitualBossFragment",
    "DeliriumPinnacleKey",
    "EmergentInstinct",
+   "EmergentPossibility",
    "Expedition2Logbook",
    "Expedition2LogbookMedved",
    "Expedition2LogbookOlroth",
-   "Expedition2LogbookUhtred",
-   "Expedition2LogbookVorana",
-   "ExpeditionPinnacleKey"
+   "Expedition2LogbookUhtred"
   ],
-  "latestHour": 1798866000
+  "latestHour": 1798902000
  },
  "notice": "This product isn't affiliated with or endorsed by Grinding Gear Games in any way."
 }
